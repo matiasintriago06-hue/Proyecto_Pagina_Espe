@@ -640,4 +640,16 @@ footer {
     .formulario-carreras button {
         width: 100%;
     }
+
+    .banner > img {
+        height: 300px;
+    }
+
+    .informacion-banner .boton,
+    .informacion-banner .boton-secundario {
+        display: block;
+        width: 100%;
+        margin: 7px 0 0;
+        text-align: center;
+    }
 }
