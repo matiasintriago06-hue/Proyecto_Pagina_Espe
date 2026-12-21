@@ -160,6 +160,7 @@ button:hover, .boton:hover {
 
 .menu details[open] summary {
     color: var(--verde-espe);
+    background-color: #dceadf;
 }
 
 .submenu {
