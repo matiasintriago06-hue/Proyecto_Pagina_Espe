@@ -624,3 +624,20 @@ footer {
         width: 42%;
     }
 }
+
+/* Ajustes adicionales para celulares pequeños */
+@media (max-width: 480px) {
+    .buscar {
+        width: 100%;
+    }
+
+    .buscar input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .formulario-carreras select,
+    .formulario-carreras button {
+        width: 100%;
+    }
+}
