@@ -78,3 +78,17 @@ a.bdt-link-muted,.bdt-link-muted a,.bdt-link-toggle .bdt-link-muted{color:#999}a
     outline-offset: 3px;
     box-shadow: 0 0 0 2px white;
 }
+
+/* Respetar la preferencia del sistema para reducir movimientos. */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto !important;
+    }
+    .premium-menu-link,
+    .wespe-mnav__row,
+    .ucarr-evp__nav-btn,
+    .ucarr-evp-featured__cta {
+        transition: none !important;
+        animation: none !important;
+    }
+}
