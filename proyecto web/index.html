@@ -110,6 +110,49 @@
             </div>
         </section>
 
+        <section class="bienvenida contenedor">
+            <h1>Universidad de las Fuerzas Armadas <span>ESPE</span></h1>
+            <div class="sedes">
+                <a href="https://www.espe.edu.ec/matriz-sangolqui/">Matriz Sangolquí</a>
+                <a href="https://www.espe.edu.ec/sede-latacunga/">Sede Latacunga</a>
+                <a href="https://www.espe.edu.ec/sede-santo-domingo/">Sede Santo Domingo</a>
+            </div>
+            <h2>¿Qué quieres estudiar?</h2>
+            <!-- Este formulario envía la búsqueda a la página oficial. -->
+            <form class="formulario-carreras" action="https://www.espe.edu.ec/hub-carreras/" method="get">
+                <select name="ucarr_tipo" aria-label="Nivel">
+                    <option value="">Nivel</option>
+                    <option value="grado">Grado</option>
+                </select>
+                <select name="ucarr_tipo_programa" aria-label="Tipo de carrera">
+                    <option value="">Tipo de carrera</option>
+                    <option value="ingenieria">Ingeniería</option>
+                    <option value="licenciatura">Licenciatura</option>
+                    <option value="medico-a">Médico/a</option>
+                    <option value="tecnologia">Tecnología</option>
+                </select>
+                <select name="ucarr_modalidad" aria-label="Modalidad">
+                    <option value="">Modalidad</option>
+                    <option value="presencial">Presencial</option>
+                    <option value="en-linea">En línea</option>
+                    <option value="dual">Dual</option>
+                </select>
+                <select name="ucarr_sede" aria-label="Campus">
+                    <option value="">Campus</option>
+                    <option value="campus-matriz-sangolqui">Sangolquí</option>
+                    <option value="campus-latacunga">Latacunga</option>
+                    <option value="campus-santo-domingo">Santo Domingo</option>
+                    <option value="iasa-i">IASA I</option>
+                    <option value="esma">ESMA</option>
+                    <option value="esmena">ESMENA</option>
+                    <option value="esmil">ESMIL</option>
+                    <option value="essuna">ESSUNA</option>
+                    <option value="etfa">ETFA</option>
+                </select>
+                <button type="submit">Buscar carreras</button>
+            </form>
+        </section>
+
     </main>
 
 </body>
