@@ -653,6 +653,10 @@ footer {
         flex: none;
     }
 
+    .galeria img {
+        height: auto;
+    }
+
     .egresados {
         flex-wrap: wrap;
     }
