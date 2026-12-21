@@ -274,12 +274,13 @@ button:hover, .boton:hover {
     background-color: #f6f6f6;
     border: 1px solid #ddd;
     padding: 17px;
-    max-width: 810px;
+    max-width: 870px;
     margin: auto;
 }
 
 .formulario-carreras select {
-    width: 143px;
+    width: 156px;
+    max-width: 100%;
 }
 
 /* Secciones y tarjetas */
