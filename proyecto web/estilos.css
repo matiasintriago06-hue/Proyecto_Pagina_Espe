@@ -463,9 +463,12 @@ button:hover, .boton:hover {
 
 .eventos article {
     flex: 1;
+    min-width: 0;
     background-color: white;
     border: 1px solid #ccc;
     padding: 16px;
+    display: flex;
+    flex-direction: column;
 }
 
 .eventos img {
@@ -484,6 +487,8 @@ button:hover, .boton:hover {
 
 .eventos a {
     font-weight: bold;
+    margin-top: auto;
+    align-self: flex-start;
 }
 
 .certificaciones {
