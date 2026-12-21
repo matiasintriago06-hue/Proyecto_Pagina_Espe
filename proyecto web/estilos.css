@@ -110,3 +110,55 @@ button:hover, .boton:hover {
     text-decoration: none;
 }
 
+.menu {
+    background-color: #eeeeee;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 15px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu details {
+    position: relative;
+}
+
+.menu summary {
+    cursor: pointer;
+    padding: 15px 5px;
+    font-size: 14px;
+    color: #222;
+}
+
+.menu details[open] summary {
+    color: #00723d;
+}
+
+.submenu {
+    background-color: white;
+    border: 1px solid #cccccc;
+    width: 220px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 2;
+}
+
+.menu details:last-child .submenu {
+    left: auto;
+    right: 0;
+}
+
+.submenu a {
+    display: block;
+    padding: 11px 13px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 14px;
+}
+
+.submenu a:hover {
+    background-color: #e7f3e9;
+}
+
