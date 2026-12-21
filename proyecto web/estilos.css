@@ -661,4 +661,17 @@ footer {
     .egresados img {
         height: 220px;
     }
+
+    .cifras strong {
+        font-size: 26px;
+    }
+
+    .columnas-pie {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .columnas-pie a {
+        overflow-wrap: anywhere;
+    }
 }
