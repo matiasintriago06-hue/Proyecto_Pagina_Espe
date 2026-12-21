@@ -92,3 +92,11 @@ a.bdt-link-muted,.bdt-link-muted a,.bdt-link-toggle .bdt-link-muted{color:#999}a
         animation: none !important;
     }
 }
+
+/* Permitir leer y cerrar el consentimiento en pantallas pequeñas. */
+@media (max-width: 480px) {
+    .cmplz-cookiebanner {
+        max-height: calc(100vh - 24px);
+        overflow-y: auto;
+    }
+}
