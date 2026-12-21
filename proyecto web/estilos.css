@@ -94,6 +94,12 @@ img {
 .buscar {
     display: flex;
     gap: 5px;
+    max-width: 100%;
+}
+
+.buscar input {
+    flex: 1;
+    min-width: 0;
 }
 
 input, select, button {
