@@ -400,3 +400,35 @@ button:hover, .boton:hover {
     border-radius: 3px;
 }
 
+/* Eventos y certificaciones */
+.eventos {
+    display: flex;
+    gap: 20px;
+    margin: 22px 0;
+}
+
+.eventos article {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 16px;
+}
+
+.eventos img {
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.eventos .fecha {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00723d;
+    margin: 0 0 12px;
+}
+
+.eventos a {
+    font-weight: bold;
+}
+
