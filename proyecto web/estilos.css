@@ -162,3 +162,43 @@ button:hover, .boton:hover {
     background-color: #e7f3e9;
 }
 
+/* Imagen principal y buscador de carreras */
+.banner {
+    position: relative;
+}
+
+.banner > img {
+    width: 100%;
+    height: 360px;
+    display: block;
+    object-fit: cover;
+}
+
+.informacion-banner {
+    position: absolute;
+    bottom: 25px;
+    left: 5%;
+    padding: 19px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 4px;
+}
+
+.informacion-banner h2 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.informacion-banner span {
+    color: #00723d;
+}
+
+.boton-secundario {
+    display: inline-block;
+    border: 1px solid #00723d;
+    padding: 9px 11px;
+    font-size: 14px;
+    border-radius: 3px;
+    margin-left: 5px;
+}
+
