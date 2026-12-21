@@ -171,6 +171,8 @@ button:hover, .boton:hover {
     top: 100%;
     left: 0;
     z-index: 2;
+    max-height: 42vh;
+    overflow-y: auto;
 }
 
 .menu details:nth-last-child(-n+2) .submenu {
@@ -554,6 +556,7 @@ footer {
     .menu .submenu {
         position: static;
         max-width: 100%;
+        max-height: none;
     }
 
     .tarjetas, .eventos {
@@ -598,6 +601,7 @@ footer {
     .submenu {
         position: static;
         width: 100%;
+        max-height: none;
     }
 
     .banner > img {
