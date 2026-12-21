@@ -252,3 +252,61 @@ button:hover, .boton:hover {
     width: 143px;
 }
 
+/* Secciones y tarjetas */
+.seccion, .seccion-gris {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.seccion-gris {
+    background-color: #f2f2f2;
+}
+
+.titulo {
+    font-size: 25px;
+    color: #00723d;
+    border-bottom: 2px solid #00723d;
+    padding-bottom: 9px;
+    margin-bottom: 15px;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 20px;
+    margin-top: 22px;
+    margin-bottom: 20px;
+}
+
+.tarjeta {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #d5d5d5;
+}
+
+.tarjeta img {
+    height: 185px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido {
+    padding: 16px;
+}
+
+.contenido h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.contenido p {
+    font-size: 15px;
+    margin: 0 0 14px;
+}
+
+.contenido a {
+    font-weight: bold;
+    font-size: 14px;
+}
+
