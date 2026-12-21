@@ -348,6 +348,11 @@ button:hover, .boton:hover {
     align-self: flex-start;
 }
 
+.contenido a, .eventos a, .certificaciones > a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* Oferta académica */
 .ofertas {
     display: flex;
