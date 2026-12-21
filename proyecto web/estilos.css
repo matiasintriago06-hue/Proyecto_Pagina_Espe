@@ -538,6 +538,26 @@ footer {
         position: static;
         max-width: 100%;
     }
+
+    .tarjetas, .eventos {
+        gap: 12px;
+    }
+
+    .contenido {
+        padding: 12px;
+    }
+
+    .tarjeta img {
+        height: 165px;
+    }
+
+    .egresados {
+        flex-wrap: wrap;
+    }
+
+    .egresados article {
+        flex: 1 1 40%;
+    }
 }
 
 /* Ajustes para pantallas pequeñas */
