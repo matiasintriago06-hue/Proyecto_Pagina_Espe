@@ -389,6 +389,7 @@ button:hover, .boton:hover {
     width: 100%;
     height: 160px;
     object-fit: cover;
+    object-position: center 25%;
 }
 
 .egresados h3 {
@@ -651,5 +652,13 @@ footer {
         width: 100%;
         margin: 7px 0 0;
         text-align: center;
+    }
+
+    .egresados article {
+        flex-basis: 100%;
+    }
+
+    .egresados img {
+        height: 220px;
     }
 }
