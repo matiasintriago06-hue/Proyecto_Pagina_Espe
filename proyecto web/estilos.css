@@ -676,6 +676,8 @@ footer {
 
     .cifras div {
         width: 42%;
+        min-width: 0;
+        overflow-wrap: anywhere;
     }
 }
 
