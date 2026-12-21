@@ -470,3 +470,41 @@ button:hover, .boton:hover {
     margin: 7px 0;
 }
 
+/* Pie de página */
+footer {
+    background-color: #005d32;
+    color: white;
+    padding: 25px 0 0;
+}
+
+.columnas-pie {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.logo-pie {
+    width: 100px;
+    display: block;
+}
+
+.columnas-pie h3 {
+    font-size: 16px;
+}
+
+.columnas-pie a {
+    display: block;
+    color: white;
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.derechos {
+    text-align: center;
+    border-top: 1px solid #91b29c;
+    padding: 15px;
+    margin: 20px 0 0;
+    font-size: 13px;
+}
+
