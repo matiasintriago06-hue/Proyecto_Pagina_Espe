@@ -432,3 +432,22 @@ button:hover, .boton:hover {
     font-weight: bold;
 }
 
+.certificaciones {
+    text-align: center;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.logos img {
+    width: 125px;
+    height: 95px;
+    object-fit: contain;
+}
+
