@@ -508,3 +508,65 @@ footer {
     font-size: 13px;
 }
 
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .barra-superior {
+        gap: 10px;
+    }
+
+    .cabecera, .tarjetas, .eventos, .galeria {
+        flex-direction: column;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .menu summary {
+        border-bottom: 1px solid #ddd;
+    }
+
+    .submenu {
+        position: static;
+        width: 100%;
+    }
+
+    .banner > img {
+        height: 270px;
+    }
+
+    .informacion-banner {
+        left: 10px;
+        right: 10px;
+        bottom: 15px;
+        padding: 12px;
+    }
+
+    .informacion-banner h2 {
+        font-size: 20px;
+    }
+
+    .bienvenida h1 {
+        font-size: 24px;
+    }
+
+    .formulario-carreras select {
+        width: 45%;
+    }
+
+    .galeria > img, .galeria > a {
+        width: 100%;
+    }
+
+    .egresados {
+        flex-wrap: wrap;
+    }
+
+    .egresados article {
+        flex: 1 1 40%;
+    }
+
+    .cifras div {
+        width: 42%;
+    }
+}
