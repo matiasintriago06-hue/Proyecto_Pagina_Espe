@@ -415,6 +415,8 @@ button:hover, .boton:hover {
 
 .egresados article {
     flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
     padding: 12px;
     background-color: white;
     color: #222;
