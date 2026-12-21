@@ -345,7 +345,8 @@ button:hover, .boton:hover {
 }
 
 .galeria > img, .galeria > a {
-    width: calc((100% - 20px) / 3);
+    flex: 1 1 0;
+    min-width: 0;
 }
 
 .galeria img {
@@ -608,6 +609,7 @@ footer {
 
     .galeria > img, .galeria > a {
         width: 100%;
+        flex: none;
     }
 
     .egresados {
