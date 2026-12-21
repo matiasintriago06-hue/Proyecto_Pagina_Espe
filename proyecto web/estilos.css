@@ -451,3 +451,22 @@ button:hover, .boton:hover {
     object-fit: contain;
 }
 
+.cifras {
+    background-color: #e9efe9;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 25px 15px;
+    gap: 15px;
+}
+
+.cifras strong {
+    font-size: 32px;
+    color: #00723d;
+}
+
+.cifras p {
+    margin: 7px 0;
+}
+
