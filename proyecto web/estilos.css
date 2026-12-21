@@ -1,4 +1,8 @@
 /* Estilos generales de la página */
+:root {
+    --verde-espe: #00723d;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -47,7 +51,7 @@ img {
 
 /* Encabezado y menú */
 .barra-superior {
-    background-color: #00723d;
+    background-color: var(--verde-espe);
     padding: 14px 20px;
     display: flex;
     justify-content: center;
@@ -63,7 +67,7 @@ img {
 
 .barra-superior .postular {
     background-color: white;
-    color: #00723d;
+    color: var(--verde-espe);
     padding: 9px 15px;
     border-radius: 4px;
     font-weight: bold;
@@ -104,7 +108,7 @@ input, select {
 
 button, .boton {
     color: white;
-    background-color: #00723d;
+    background-color: var(--verde-espe);
     border: none;
     border-radius: 3px;
     padding: 10px 15px;
@@ -141,7 +145,7 @@ button:hover, .boton:hover {
 }
 
 .menu details[open] summary {
-    color: #00723d;
+    color: var(--verde-espe);
 }
 
 .submenu {
@@ -198,12 +202,12 @@ button:hover, .boton:hover {
 }
 
 .informacion-banner span {
-    color: #00723d;
+    color: var(--verde-espe);
 }
 
 .boton-secundario {
     display: inline-block;
-    border: 1px solid #00723d;
+    border: 1px solid var(--verde-espe);
     padding: 9px 11px;
     font-size: 14px;
     border-radius: 3px;
@@ -216,7 +220,7 @@ button:hover, .boton:hover {
 }
 
 .bienvenida h1 {
-    color: #00723d;
+    color: var(--verde-espe);
     font-size: 32px;
     margin-bottom: 18px;
 }
@@ -272,8 +276,8 @@ button:hover, .boton:hover {
 
 .titulo {
     font-size: 25px;
-    color: #00723d;
-    border-bottom: 2px solid #00723d;
+    color: var(--verde-espe);
+    border-bottom: 2px solid var(--verde-espe);
     padding-bottom: 9px;
     margin-bottom: 15px;
 }
@@ -360,7 +364,7 @@ button:hover, .boton:hover {
 
 /* Graduados */
 .alumni {
-    background-color: #00723d;
+    background-color: var(--verde-espe);
     padding: 30px 0;
     text-align: center;
     color: white;
@@ -388,7 +392,7 @@ button:hover, .boton:hover {
 
 .egresados h3 {
     font-size: 17px;
-    color: #00723d;
+    color: var(--verde-espe);
     margin-top: 12px;
 }
 
@@ -402,7 +406,7 @@ button:hover, .boton:hover {
 
 .boton-blanco {
     display: inline-block;
-    color: #00723d;
+    color: var(--verde-espe);
     background-color: white;
     padding: 9px 16px;
     border-radius: 3px;
@@ -432,7 +436,7 @@ button:hover, .boton:hover {
 .eventos .fecha {
     font-size: 24px;
     font-weight: bold;
-    color: #00723d;
+    color: var(--verde-espe);
     margin: 0 0 12px;
 }
 
@@ -471,7 +475,7 @@ button:hover, .boton:hover {
 
 .cifras strong {
     font-size: 32px;
-    color: #00723d;
+    color: var(--verde-espe);
 }
 
 .cifras p {
