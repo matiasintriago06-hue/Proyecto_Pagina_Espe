@@ -158,7 +158,7 @@ button:hover, .boton:hover {
     z-index: 2;
 }
 
-.menu details:last-child .submenu {
+.menu details:nth-last-child(-n+2) .submenu {
     left: auto;
     right: 0;
 }
@@ -518,6 +518,26 @@ footer {
     padding: 15px;
     margin: 20px 0 0;
     font-size: 13px;
+}
+
+/* Ajustes para tabletas */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .barra-superior {
+        gap: 14px;
+    }
+
+    .menu {
+        gap: 7px;
+    }
+
+    .menu summary {
+        font-size: 13px;
+    }
+
+    .menu .submenu {
+        position: static;
+        max-width: 100%;
+    }
 }
 
 /* Ajustes para pantallas pequeñas */
