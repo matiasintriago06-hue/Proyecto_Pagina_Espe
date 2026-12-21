@@ -394,6 +394,11 @@ button:hover, .boton:hover {
     background-color: #f2f2f2;
 }
 
+.galeria a:hover span, .galeria a:focus-visible span {
+    background-color: #dceadf;
+    text-decoration: underline;
+}
+
 /* Graduados */
 .alumni {
     background-color: var(--verde-espe);
