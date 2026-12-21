@@ -100,3 +100,17 @@ a.bdt-link-muted,.bdt-link-muted a,.bdt-link-toggle .bdt-link-muted{color:#999}a
         overflow-y: auto;
     }
 }
+
+/* Mantener legibles los datos de eventos en pantallas estrechas. */
+@media (max-width: 480px) {
+    .ucarr-evp-featured__title,
+    .ucarr-evp-featured__meta span {
+        overflow-wrap: anywhere;
+    }
+    .ucarr-evp-featured__head {
+        gap: .4rem;
+    }
+    .ucarr-evp-featured__meta li {
+        min-width: 0;
+    }
+}
