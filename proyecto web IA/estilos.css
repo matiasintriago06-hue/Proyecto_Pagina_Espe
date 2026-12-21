@@ -51,3 +51,15 @@ a.bdt-link-muted,.bdt-link-muted a,.bdt-link-toggle .bdt-link-muted{color:#999}a
 .ucarr-evp-featured__shade {
     display: none;
 }
+
+/* Mantener visible todo el afiche de la Novena Navideña. */
+.ucarr-evp-featured__badge {
+    position: relative;
+    top: auto;
+    left: auto;
+    align-self: flex-start;
+    margin: 12px 1.35rem 0;
+}
+.ucarr-evp-featured__body {
+    padding-top: .75rem;
+}
