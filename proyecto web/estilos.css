@@ -37,3 +37,27 @@ img {
     margin: auto;
 }
 
+/* Encabezado y menú */
+.barra-superior {
+    background-color: #00723d;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+
+.barra-superior a {
+    color: white;
+}
+
+.barra-superior .postular {
+    background-color: white;
+    color: #00723d;
+    padding: 9px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
