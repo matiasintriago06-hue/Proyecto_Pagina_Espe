@@ -61,3 +61,52 @@ img {
     font-weight: bold;
 }
 
+.cabecera {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 19px 0;
+    gap: 18px;
+}
+
+.logo {
+    width: 230px;
+    display: block;
+}
+
+.buscar {
+    display: flex;
+    gap: 5px;
+}
+
+input, select, button {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    font-size: 14px;
+}
+
+input, select {
+    border: 1px solid #bcbcbc;
+    border-radius: 3px;
+    background-color: white;
+}
+
+button, .boton {
+    color: white;
+    background-color: #00723d;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 14px;
+}
+
+button:hover, .boton:hover {
+    background-color: #00592e;
+    text-decoration: none;
+}
+
