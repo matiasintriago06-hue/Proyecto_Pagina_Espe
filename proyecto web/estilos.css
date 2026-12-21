@@ -27,6 +27,14 @@ a:hover {
     text-decoration: underline;
 }
 
+/* Foco visible para navegar con el teclado */
+a:focus-visible, button:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px white;
+}
+
 img {
     max-width: 100%;
 }
