@@ -63,3 +63,18 @@ a.bdt-link-muted,.bdt-link-muted a,.bdt-link-toggle .bdt-link-muted{color:#999}a
 .ucarr-evp-featured__body {
     padding-top: .75rem;
 }
+
+/* Indicador de foco para usuarios que navegan con el teclado. */
+.premium-menu-link:focus-visible,
+.wespe-mnav button:focus-visible,
+.wespe-global-search button:focus-visible,
+.wespe-global-search input:focus-visible,
+.ucarr-buscador button:focus-visible,
+.ucarr-buscador select:focus-visible,
+.ucarr-evp__filters input:focus-visible,
+.ucarr-evp__filters select:focus-visible,
+.ucarr-evp-featured__cta:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 2px white;
+}
